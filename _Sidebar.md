@@ -1,5 +1,7 @@
 # Navigation
 * [Home](Home)
+* [Guides](Guides)
+* [FAQ](FAQ)
 ## Modules
 * Auction
 * [Bank](Bank)
