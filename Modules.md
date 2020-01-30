@@ -1,11 +1,11 @@
 * Auction
-* [Bank](Bank)
+* [Bank](Bank-Module)
 * Core
-* [Currency](Currency)
+* [Currency](Currency-Module)
 * Loot
 * Faction
-* [Mail](Mail)
+* [Mail](Mail-Module)
 * Quests
-* [Shop](Shop)
+* [Shop](Shop-Module)
 * Value
 * Zones
