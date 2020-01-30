@@ -1,4 +1,5 @@
 # Navigation
+## General
 * [Home](Home)
 * [Guides](Guides)
 * [FAQ](FAQ)
