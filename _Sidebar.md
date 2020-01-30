@@ -2,7 +2,7 @@
 * [Home](Home)
 * [Guides](Guides)
 * [FAQ](FAQ)
-## Modules
+## [Modules](Modules)
 * Auction
 * [Bank](Bank)
 * Core
