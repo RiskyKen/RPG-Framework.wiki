@@ -6,7 +6,7 @@ New mail systems can be added by creating json files in the mail directory.
 
 `character_limit` - Max number of character allowed in a mail message.
 
-`message_cost`
+`message_cost` - The cost to send a message. (see [cost](c))
 
 `attachment_cost`
 
