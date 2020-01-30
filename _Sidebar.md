@@ -2,7 +2,7 @@
 * Auction
 * Bank
 * Core
-* Currency
+* [Currency](Currency)
 * Faction
 * [Mail](Mail)
 * Quests
