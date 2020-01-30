@@ -1,4 +1,3 @@
-# Mail JSON File
 New mail systems can be added by creating json files in the mail directory.
 ***
 ## Json file properties.
