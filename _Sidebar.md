@@ -2,12 +2,12 @@
 * [Home](Home)
 ## Modules
 * Auction
-* Bank
+* [Bank](Bank)
 * Core
 * [Currency](Currency)
 * Faction
 * [Mail](Mail)
 * Quests
-* Shop
+* [Shop](Shop)
 * Value
 * Zones
