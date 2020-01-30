@@ -1,4 +1,5 @@
 # Currency Module
 
-[Currency JSON](Currency-JSON)
+[Currency-JSON](Currency-JSON)
+
 [Cost](Cost)
