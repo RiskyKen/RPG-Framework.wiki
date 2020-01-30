@@ -1,6 +1,5 @@
 # Navigation
 * [Home](Home)
-
 ## Modules
 * Auction
 * Bank
