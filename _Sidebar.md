@@ -1,4 +1,7 @@
-# Modules
+# Navigation
+* [Home](Home)
+
+## Modules
 * Auction
 * Bank
 * Core
