@@ -3,7 +3,7 @@
 * core
 * currency
 * faction
-* mail
+* [Mail](Mail)
 * quests
 * shop
 * zones
