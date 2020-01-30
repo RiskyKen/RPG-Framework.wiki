@@ -7,4 +7,5 @@
 * [Mail](Mail)
 * Quests
 * Shop
+* Value
 * Zones
