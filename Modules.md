@@ -2,6 +2,7 @@
 * [Bank](Bank)
 * Core
 * [Currency](Currency)
+* Loot
 * Faction
 * [Mail](Mail)
 * Quests
