@@ -6,27 +6,27 @@ New mail systems can be added by creating json files in the mail directory.
 
 `character_limit` - Max number of character allowed in a mail message.
 
-`message_cost` - The cost to send a message. (see [cost](c))
+`message_cost` - The cost to send a message. (see [cost](Cost) for formatting)
 
-`attachment_cost`
+`attachment_cost` - The cost of each attachment. (see [cost](Cost) for formatting)
 
-`inbox_size`
+`inbox_size` - The maximum number of messages the inbox can display.
 
-`max_attachments`
+`max_attachments` - The maximum number of attachments a message can have.
 
-`sending_enabled`
+`sending_enabled` - If false only creative mode players will be able to send messages.
 
-`allow_sending_to_self`
+`allow_sending_to_self` - Can players can send message to themself.
 
-`mailbox_flag_render`
+`mailbox_flag_render` - Should the mailbox block render it's flag.
 
-`mailbox_flag_render_distance`
+`mailbox_flag_render_distance` - How far away is the mailbox flag rendered in blocks.
 
-`chat_notification_at_login`
+`chat_notification_at_login` - Display a chat message to the user when they login if they have mail.
 
-`chat_notification_on_new_message`
+`chat_notification_on_new_message` - Display a chat message to the user when they get mail.
 
-`cost_algorithm`
+`cost_algorithm` - JavaScript used to calculate the cost of sending a message. Functions are `getAttachmentCount`, `getStackSize(index)` and `getStackValue(index)` see [Value](Value),
 
 `gui_icons`
 
