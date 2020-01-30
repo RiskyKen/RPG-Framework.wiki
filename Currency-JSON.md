@@ -1,5 +1,3 @@
-# Currency JSON
-
 Example json file.
 ```json
 {
