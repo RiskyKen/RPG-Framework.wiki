@@ -1,3 +1,3 @@
-# Mail module
+Stub
 
 [Mail-JSON](Mail-JSON)
