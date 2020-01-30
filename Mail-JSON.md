@@ -26,7 +26,7 @@ New mail systems can be added by creating json files in the mail directory.
 
 `chat_notification_on_new_message` - Display a chat message to the user when they get mail.
 
-`cost_algorithm` - JavaScript used to calculate the cost of sending a message. Functions are `getAttachmentCount`, `getStackSize(index)` and `getStackValue(index)` see [Value](Value),
+`cost_algorithm` - JavaScript used to calculate the cost of sending a message. Functions are **getAttachmentCount**, **getStackSize(index)** and **getStackValue(index)** see [Value](Value),
 
 `gui_icons`
 
