@@ -1,0 +1,9 @@
+* auction
+* bank
+* core
+* currency
+* faction
+* mail
+* quests
+* shop
+* zones
