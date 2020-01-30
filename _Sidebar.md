@@ -1,5 +1,9 @@
-ad
-***
-
-awfd
-awfaf
+* auction
+* bank
+* core
+* currency
+* faction
+* mail
+* quests
+* shop
+* zones
