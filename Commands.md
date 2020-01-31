@@ -8,6 +8,6 @@
 * Shop
 
 # Currency
-`/rpg currency <add|set|remove> "<currency name>" <player> <amount>`
-`/rpg currency add "Common" @p 50`
+`/rpg currency <add|set|remove> "<currency name>" <player> <amount>`<br/>
+`/rpg currency add "Common" @p 50`<br/>
 `/rpg currency remove"Common" SomeUser 10`
