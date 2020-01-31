@@ -1,13 +1,14 @@
 Stub - Unfinished Page
 # Contents
-* Info
-* Bank
-* Currency
-* Dev
-* Integration
-* Loot
-* Mail
-* Shop
+* [Info](Commands#Info)
+* [Bank](Commands#Bank)
+* [Currency](Commands#Currency)
+* [Dev](Commands#Dev)
+* [Integration](Commands#Integration)
+* [Loot](Commands#Loot)
+* [Mail](Commands#Mail)
+* [Shop](Commands#Shop)
+
 # Info
 Commands parameters with angle brackets **<>** are required.<br/>
 Commands parameters with square brackets **[]** are optional.<br/>
