@@ -10,25 +10,52 @@ Stub - Unfinished Page
 * Shop
 # Info
 Commands parameters with angle brackets **<>** are required.<br/>
-Commands parameters with square brackets **[]** are optional.
+Commands parameters with square brackets **[]** are optional.<br/>
 
 # Bank
 `/rpg bank reload`<br/>
-`/rpg bank open "<bank>"`
+Reloads all JSON files in the bank directory.
+
+`/rpg bank open "<bank>"`<br/>
+Opens the players bank.
 
 # Currency
 `/rpg currency reload`<br/>
+Reloads all JSON files in the currency directory.
+
 `/rpg currency <add|set|remove> "<currency name>" <player> <amount>`<br/>
 `/rpg currency add "Common" @p 50`<br/>
 `/rpg currency set "Common" SomeUser 10`<br/>
-`/rpg currency remove "Common" SomeUser 10`
+`/rpg currency remove "Common" SomeUser 10`<br/>
 
 # Dev
+**!! Developer commands - Do not use !!**<br/>
+`/rpg dev sql-test`<br/>
+`/rpg dev create-player-table`<br/>
+`/rpg dev add-player`<br/>
+`/rpg dev print-player-table`<br/>
+`/rpg dev sql <SQL>`<br/>
 
 # Integration
+`/rpg integration fantasticlib-import`<br/>
 
 # Loot
+`/rpg loot open_loot_editor` Unfinished do not use.<br/>
+`/rpg loot db_test` Developer command do not use.<br/>
 
 # Mail
+`/rpg mail reload`<br/>
+Reloads all JSON files in the mail directory.
 
 # Shop
+`/rpg shop open <shop id> [target player]`<br/>
+Open shop for a player.
+
+`/rpg shop import_json`<br/>
+Imports shop JSON files from the shops directory to the database.
+
+`/rpg shop export_json`<br/>
+Exports shops to shops directory as JSON files from the database.
+
+`/rpg shop export_sql`<br/>
+Exports shop data from the rpg database to the shops database.
