@@ -40,8 +40,11 @@ Reloads all JSON files in the currency directory.
 `/rpg integration fantasticlib-import`<br/>
 
 # Loot
-`/rpg loot open_loot_editor` Unfinished do not use.<br/>
-`/rpg loot db_test` Developer command do not use.<br/>
+`/rpg loot open_loot_editor`<br/>
+Unfinished do not use.
+
+`/rpg loot db_test`<br/>
+Developer command do not use.
 
 # Mail
 `/rpg mail reload`<br/>
