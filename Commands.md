@@ -17,7 +17,7 @@ Commands parameters with square brackets **[]** are optional.<br/>
 `/rpg bank reload`<br/>
 Reloads all JSON files in the bank directory.
 
-`/rpg bank open "<bank>"`<br/>
+`/rpg bank open "<bank>" [target player]`<br/>
 Opens the players bank.
 
 # Currency
