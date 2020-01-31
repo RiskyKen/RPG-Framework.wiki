@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Guides](Guides)
 * [FAQ](FAQ)
+* [Commands](Commands)
 ## [Modules](Modules)
 * Auction
 * [Bank](Bank-Module)
