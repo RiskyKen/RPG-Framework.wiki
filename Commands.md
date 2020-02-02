@@ -24,10 +24,14 @@ Opens the players bank.
 `/rpg currency reload`<br/>
 Reloads all JSON files in the currency directory.
 
-`/rpg currency <add|set|remove> "<currency name>" <player> <amount>`<br/>
-`/rpg currency add "Common" @p 50`<br/>
-`/rpg currency set "Common" SomeUser 10`<br/>
-`/rpg currency remove "Common" SomeUser 10`<br/>
+`/rpg currency add "<currency name>" <player> <amount>`<br/>
+Adds the amount to the players currency.
+
+`/rpg currency set "<currency name>" <player> <amount>`<br/>
+Sets the players currency to this amount.
+
+`/rpg currency remove "<currency name>" <player> <amount>`<br/>
+Removes the amount from the players currency.
 
 # Dev
 **!! Developer commands - Do not use !!**<br/>
@@ -39,6 +43,8 @@ Reloads all JSON files in the currency directory.
 
 # Integration
 `/rpg integration fantasticlib-import`<br/>
+Imports player list from fantasticlib into the database.<br/>
+Command for Faerun Heroes server only.
 
 # Loot
 `/rpg loot open_loot_editor`<br/>
@@ -52,7 +58,7 @@ Developer command do not use.
 Reloads all JSON files in the mail directory.
 
 # Shop
-`/rpg shop open <shop id> [target player]`<br/>
+`/rpg shop open <shop id> [target player] [source player]`<br/>
 Open shop for a player.
 
 `/rpg shop import_json`<br/>
