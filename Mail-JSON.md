@@ -1,6 +1,6 @@
-New mail systems can be added by creating json files in the mail directory.
-***
-## Json file properties.
+New mail systems can be added by creating JSON files in the mail directory.
+
+## JSON File Properties.
 `name` - Name of the mail system.
 
 `character_limit` - Max number of character allowed in a mail message.
@@ -29,8 +29,7 @@ New mail systems can be added by creating json files in the mail directory.
 
 `gui_icons`
 
-***
-Example json file.
+## Example JSON File.
 ```json
 {
   "name": "Main",
