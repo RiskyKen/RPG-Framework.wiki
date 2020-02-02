@@ -17,5 +17,5 @@ Item costing 1 Common currency and 1 stick.
 
 Item costing 1 skull of player Notch.
 ```json
-{"items": [{"item": {"id": "minecraft:skull", "damage": 0, "nbt":{"SkullOwner": "Notch"}}, "matchMeta": true, "matchNBT": false}]}
+{"items": [{"item": {"id": "minecraft:skull", "damage": 0, "nbt":{"SkullOwner": "Notch"}}, "matchMeta": true, "matchNBT": true}]}
 ```
