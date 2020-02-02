@@ -1,4 +1,6 @@
 Stub
+
+Example JSON file.
 ```json
 {
   "name": "Bank Of Economy",
@@ -7,7 +9,8 @@ Stub
   "tabSlotCountWidth": 9,
   "tabSlotCountHeight": 4,
   "tabStartingCount": 1,
-  "tabMaxCount": 10,
+  "tabMaxCount": 6,
+  "tabIconIndex": 14,
   "tabUnlockCosts": [
     {"items": [], "currency": {"currency": "Common", "amount": 100}},
     {"items": [], "currency": {"currency": "Common", "amount": 250}},
