@@ -2,7 +2,7 @@ New banks can be added by creating JSON files in the bank directory.
 
 ## Json File Properties.
 `name`<br/>
-Name of the mail system.
+Name of the bank.
 
 `depositCost`<br/>
 Cost to deposit items. (see [cost](Cost) for formatting)
