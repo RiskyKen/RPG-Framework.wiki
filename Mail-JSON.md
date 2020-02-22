@@ -5,6 +5,8 @@ New mail systems can be added by creating JSON files in the mail directory.
 
 `character_limit` - Max number of character allowed in a mail message.
 
+`currency` - Name of the currency this mail system uses.
+
 `message_cost` - The cost to send a message. (see [cost](Cost) for formatting)
 
 `attachment_cost` - The cost of each attachment. (see [cost](Cost) for formatting)
@@ -34,8 +36,9 @@ New mail systems can be added by creating JSON files in the mail directory.
 {
   "name": "Main",
   "character_limit": 500,
-  "message_cost": {"items": [], "currency": {"currency": "Common", "amount": 15}},
-  "attachment_cost": {"items": [], "currency": {"currency": "Common", "amount": 50}},
+  "currency": "Common",
+  "message_cost": 15,
+  "attachment_cost": 50,
   "inbox_size": 50,
   "max_attachments": 9,
   "sending_enabled": true,
@@ -44,6 +47,8 @@ New mail systems can be added by creating JSON files in the mail directory.
   "mailbox_flag_render_distance": 32,
   "chat_notification_at_login": true,
   "chat_notification_on_new_message": true,
+  "toast_notification_at_login": true,
+  "toast_notification_on_new_message": true,
   "cost_algorithm": "var result = function() {return ($messageCost + $attachmentCost * $attachmentCount)};",
   "gui_icons": [
     {
