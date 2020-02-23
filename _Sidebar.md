@@ -11,15 +11,15 @@
 * [Shop](Shop-Module)
 
 [comment]: <> (Not yeah implemented. Auction Bank Core Currency Faction Loot Quests Value Zones)
-## Blocks
-* Bank
-* Mailbox
-* Shop
+## [Blocks](Blocks)
+* [Bank](Blocks#Bank)
+* [Mailbox](Blocks#Mailbox)
+* [Shop](Blocks#Shop)
 
 [comment]: <> (Not yeah implemented. Auction)
-## Items
-* Basic Loot Bag
-* Currency
-* Wallet
+## [Items](Items)
+* [Basic Loot Bag](Items#Basic-Loot-Bag)
+* [Currency](Items#Currency)
+* [Wallet](Items#Wallet)
 
 [comment]: <> (Not yeah implemented. Loot Bag)
