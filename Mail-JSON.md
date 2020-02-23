@@ -34,11 +34,11 @@ New mail systems can be added by creating JSON files in the mail directory.
 ## Example JSON File.
 ```json
 {
-  "name": "Main",
+  "name": "Example Mail System",
   "character_limit": 500,
-  "currency": "Common",
-  "message_cost": 15,
-  "attachment_cost": 50,
+  "currency": "example_currency.json",
+  "message_cost": 1,
+  "attachment_cost": 5,
   "inbox_size": 50,
   "max_attachments": 9,
   "sending_enabled": true,
@@ -49,25 +49,30 @@ New mail systems can be added by creating JSON files in the mail directory.
   "chat_notification_on_new_message": true,
   "toast_notification_at_login": true,
   "toast_notification_on_new_message": true,
-  "cost_algorithm": "var result = function() {return ($messageCost + $attachmentCost * $attachmentCount)};",
+  "cost_algorithm": "var result \u003d function() {return ($messageCost + $attachmentCost * $attachmentCount)};",
   "gui_icons": [
     {
-      "gui_class_paths": ["net.minecraft.client.gui.GuiChat", ""],
+      "gui_class_paths": [
+        "net.minecraft.client.gui.GuiChat",
+        ""
+      ],
       "anchor_horizontal": "right",
       "anchor_vertical": "top",
-      "offset_horizontal": -3,
-      "offset_vertical": 3,
+      "offset_horizontal": -5,
+      "offset_vertical": 5,
       "icon_index": 19,
-      "icon_alpha": "0.75"
+      "icon_alpha": 0.75
     },
     {
-      "gui_class_paths": ["net.minecraft.client.gui.inventory.GuiInventory"],
+      "gui_class_paths": [
+        "net.minecraft.client.gui.inventory.GuiInventory"
+      ],
       "anchor_horizontal": "center",
       "anchor_vertical": "center",
       "offset_horizontal": 76,
       "offset_vertical": -70,
       "icon_index": 19,
-      "icon_alpha": "0.75"
+      "icon_alpha": 0.75
     }
   ]
 }
