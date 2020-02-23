@@ -1,9 +1,9 @@
 # Navigation
 ## General
 * [Home](Home)
-* [Guides](Guides)
-* [FAQ](FAQ)
 * [Commands](Commands)
+
+[comment]: <Not yeah added. Guides FAQ> 
 ## [Modules](Modules)
 * [Bank](Bank-Module)
 * [Currency](Currency-Module)
