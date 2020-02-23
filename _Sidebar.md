@@ -4,7 +4,7 @@
 * [Commands](Commands)
 
 [comment]: <Not yeah added. Guides FAQ> 
-## [Modules](Modules)
+## Modules
 * [Bank](Bank-Module)
 * [Currency](Currency-Module)
 * [Mail](Mail-Module)
