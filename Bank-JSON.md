@@ -31,7 +31,7 @@ An array of costs to unlock each tab. **tabMaxCount** - **tabStartingCount** to 
 ## Example JSON File.
 ```json
 {
-  "name": "Bank Of Economy",
+  "name": "Example Bank",
   "depositCost": {},
   "withdrawCost": {},
   "tabSlotCountWidth": 9,
@@ -40,11 +40,36 @@ An array of costs to unlock each tab. **tabMaxCount** - **tabStartingCount** to 
   "tabMaxCount": 6,
   "tabIconIndex": 14,
   "tabUnlockCosts": [
-    {"items": [], "currency": {"currency": "Common", "amount": 100}},
-    {"items": [], "currency": {"currency": "Common", "amount": 250}},
-    {"items": [], "currency": {"currency": "Common", "amount": 500}},
-    {"items": [], "currency": {"currency": "Common", "amount": 1000}},
-    {"items": [], "currency": {"currency": "Common", "amount": 2500}}
+    {
+      "currency": {
+        "currency": "example_currency.json",
+        "amount": 100
+      }
+    },
+    {
+      "currency": {
+        "currency": "example_currency.json",
+        "amount": 200
+      }
+    },
+    {
+      "currency": {
+        "currency": "example_currency.json",
+        "amount": 300
+      }
+    },
+    {
+      "currency": {
+        "currency": "example_currency.json",
+        "amount": 400
+      }
+    },
+    {
+      "currency": {
+        "currency": "example_currency.json",
+        "amount": 500
+      }
+    }
   ]
 }
 ```
