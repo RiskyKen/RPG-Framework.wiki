@@ -35,11 +35,8 @@ Removes the amount from the players currency.
 
 # Dev
 **!! Developer commands - Do not use !!**<br/>
-`/rpg dev sql-test`<br/>
-`/rpg dev create-player-table`<br/>
-`/rpg dev add-player`<br/>
-`/rpg dev print-player-table`<br/>
-`/rpg dev sql <SQL>`<br/>
+`/rpg dev sql <Database> <SQL>`<br/>
+`/rpg dev make_example_files`
 
 # Integration
 `/rpg integration fantasticlib-import`<br/>
@@ -66,6 +63,3 @@ Imports shop JSON files from the shops directory to the database.
 
 `/rpg shop export_json`<br/>
 Exports shops to shops directory as JSON files from the database.
-
-`/rpg shop export_sql`<br/>
-Exports shop data from the rpg database to the shops database.
