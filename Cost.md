@@ -1,6 +1,6 @@
 Example Cost
 
-Item costing 1 Common currency.
+Item costing 1 example currency.
 ```json
 {
   "currency":{
@@ -26,7 +26,7 @@ Item costing 1 stick.
 }
 ```
 
-Item costing 1 Common currency and 1 stick.
+Item costing 1 example currency and 1 stick.
 ```json
 {
   "items":[
