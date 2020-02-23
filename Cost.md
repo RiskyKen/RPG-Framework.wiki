@@ -2,7 +2,7 @@ Example Cost
 
 Item costing 1 Common currency.
 ```json
-{"currency": {"currency": "Common", "amount": 1}}
+{"currency": {"currency": "example_currency.json", "amount": 1}}
 ```
 
 Item costing 1 stick.
@@ -12,7 +12,7 @@ Item costing 1 stick.
 
 Item costing 1 Common currency and 1 stick.
 ```json
-{"items": [{"items": [{"item": {"id": "minecraft:stick", "damage": 0}, "matchMeta": true, "matchNBT": false}]}], "currency": {"currency": "Common", "amount": 1}},
+{"items": [{"items": [{"item": {"id": "minecraft:stick", "damage": 0}, "matchMeta": true, "matchNBT": false}]}], "currency": {"currency": "example_currency.json", "amount": 1}},
 ```
 
 Item costing 1 skull of player Notch.
