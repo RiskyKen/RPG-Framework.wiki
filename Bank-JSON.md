@@ -41,34 +41,44 @@ An array of costs to unlock each tab. **tabMaxCount** - **tabStartingCount** to 
   "tabIconIndex": 14,
   "tabUnlockCosts": [
     {
-      "currency": {
-        "currency": "example_currency.json",
-        "amount": 100
-      }
+      "currency": [
+        {
+          "currency": "example_currency.json",
+          "amount": 100
+        }
+      ]
     },
     {
-      "currency": {
-        "currency": "example_currency.json",
-        "amount": 200
-      }
+      "currency": [
+        {
+          "currency": "example_currency.json",
+          "amount": 200
+        }
+      ]
     },
     {
-      "currency": {
-        "currency": "example_currency.json",
-        "amount": 300
-      }
+      "currency": [
+        {
+          "currency": "example_currency.json",
+          "amount": 300
+        }
+      ]
     },
     {
-      "currency": {
-        "currency": "example_currency.json",
-        "amount": 400
-      }
+      "currency": [
+        {
+          "currency": "example_currency.json",
+          "amount": 400
+        }
+      ]
     },
     {
-      "currency": {
-        "currency": "example_currency.json",
-        "amount": 500
-      }
+      "currency": [
+        {
+          "currency": "example_currency.json",
+          "amount": 500
+        }
+      ]
     }
   ]
 }
