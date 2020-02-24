@@ -5,14 +5,15 @@ Stub - Unfinished Page
 * [Currency](Commands#Currency)
 * [Dev](Commands#Dev)
 * [Integration](Commands#Integration)
-* [Loot](Commands#Loot)
 * [Mail](Commands#Mail)
 * [Shop](Commands#Shop)
 
+[comment]: <> (Not yeah implemented. Loot)
 # Info
+Commands can run with the prefix `/rpg` or `/rpg_framework`.<br/><br/>
 Commands parameters with angle brackets **<>** are required.<br/>
 Commands parameters with square brackets **[]** are optional.<br/>
-
+Commands parameters with vertical bars **|** show command options.
 # Bank
 `/rpg bank reload`<br/>
 Reloads all JSON files in the bank directory.
@@ -43,9 +44,7 @@ Removes the amount from the players currency.
 Imports player list from fantasticlib into the database.<br/>
 Command for Faerun Heroes server only.
 
-# Loot
-`/rpg loot open_loot_editor`<br/>
-Unfinished do not use.
+[comment]: <> (Not yeah implemented. `/rpg loot open_loot_editor` Loot)
 
 `/rpg loot db_test`<br/>
 Developer command do not use.
