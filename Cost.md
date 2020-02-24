@@ -3,10 +3,12 @@ Example Cost
 Item costing 1 example currency.
 ```json
 {
-  "currency":{
-    "currency":"example_currency.json",
-    "amount":1
-  }
+  "currency":[
+    {
+      "currency":"example_currency.json",
+      "amount":100
+    }
+  ]
 }
 ```
 
@@ -43,10 +45,12 @@ Item costing 1 example currency and 1 stick.
       ]
     }
   ],
-  "currency":{
-    "currency":"example_currency.json",
-    "amount":1
-  }
+  "currency":[
+    {
+      "currency":"example_currency.json",
+      "amount":100
+    }
+  ]
 }
 ```
 
