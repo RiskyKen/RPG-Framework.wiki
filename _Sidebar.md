@@ -2,6 +2,7 @@
 ## General
 * [Home](Home)
 * [Commands](Commands)
+* [Change Log](Change-Log)
 
 [comment]: <Not yeah added. Guides FAQ> 
 ## Modules
