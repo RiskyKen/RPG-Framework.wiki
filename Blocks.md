@@ -5,5 +5,16 @@ Stub - Unfinished Page
 * [![](http://plushie.moe/projects/rpg_framework/wiki/blocks/shop.png) Shop](Blocks#Shop)
 
 # Bank
+<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/blocks/x64/bank.png">
+
+<br/><br/>
+
 # Mailbox
+<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/blocks/x64/mailbox_all.gif">
+
+<br/><br/>
+
 # Shop
+<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/blocks/x64/shop.png">
+
+<br/><br/>
