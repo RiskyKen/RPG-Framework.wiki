@@ -5,7 +5,7 @@ Stub - Unfinished Page
 * [![](http://plushie.moe/projects/rpg_framework/wiki/items/wallet.png) Wallet](Items#Wallet)
 
 # Basic Loot Bag
-<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/items/x64/shop.png">
+<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/items/x64/basic_loot_bag.png">
 
 <br/><br/>
 
@@ -20,6 +20,6 @@ Stub - Unfinished Page
 <br/><br/>
 
 # Wallet
-<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/items/x64/shop.png">
+<img align="left" src="http://plushie.moe/projects/rpg_framework/wiki/items/x64/wallet.png">
 
 <br/><br/>
